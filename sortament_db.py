@@ -1,3 +1,4 @@
+import os
 def _rect_tube_props(B, H, t, is_bent=True):
     """Площадь A (см²) и мин. радиус инерции i_min (см) для квадратных и прямоугольных труб."""
     if is_bent:
